@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanguardia Estratégica | Consultoría Privada</title>
+    <!-- Cargamos fuentes de Google de manera segura -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variables de Paleta: Gris Pizarra y Rosa Baby */
+        :root {
+            --bg-color: #f8fafc; /* Gris muy claro (fondo principal) */
+            --bg-white: #ffffff;
+            --text-dark: #0f172a; /* Gris oscuro casi negro (títulos) */
+            --text-body: #334155; /* Gris medio (texto normal) */
+            --pink-baby: #fbcfe8; /* Rosa baby muy suave */
+            --pink-accent: #f472b6; /* Rosa acento elegante */
+            --footer-bg: #1e293b;
+            --footer-text: #94a3b8;
+        }
+
+        /* Reset y configuración base */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-body);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+            background-color: var(--bg-white);
+            border-bottom: 1px solid var(--pink-baby);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+        }
+        .logo-text {
+            font-weight: 600;
+            font-size: 1.1rem;
+            letter-spacing: 0.1em;
+            color: var(--text-dark);
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+        .logo-subtext {
+            display: block;
+            font-size: 0.65rem;
+            color: var(--pink-accent);
+        }
+        .btn-consultar {
+            background-color: var(--text-dark);
+            color: white;
+            padding: 0.6rem 1.5rem;
+            border-radius: 99px;
+            text-decoration: none;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: background-color 0.3s ease;
+        }
+        .btn-consultar:hover { background-color: var(--pink-accent); }
+
+        header {
+            text-align: center;
+            padding: 5rem 1.5rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .tagline {
+            color: var(--pink-accent);
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            color: var(--text-dark);
+            font-size: clamp(2.5rem, 5vw, 4rem); /* Responsive font */
+            margin: 1.5rem 0;
+            line-height: 1.1;
+        }
+        .hero-text {
+            font-weight: 300;
+            font-size: 1.1rem;
+            max-width: 650px;
+            margin: 0 auto 3rem auto;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .gallery img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .services {
+            background-color: var(--bg-white);
+            padding: 5rem 1.5rem;
+        }
+        .services-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .services h2 {
+            font-size: 1.8rem;
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--pink-accent);
+            padding-left: 1rem;
+        }
+        .services-list {
+            list-style: none;
+            margin-top: 2rem;
+        }
+        .services-list li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            font-size: 1.05rem;
+        }
+        .services-list li::before {
+            content: "";
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background-color: var(--pink-baby);
+            border-radius: 50%;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        footer {
+            background-color: var(--footer-bg);
+            color: var(--footer-text);
+            text-align: center;
+            padding: 3rem 1.5rem;
+        }
+        .footer-quote {
+            font-style: italic;
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+        }
+        .footer-legal {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            opacity: 0.7;
+        }
+
+        /* Ajustes para móviles */
+        @media (max-width: 600px) {
+            nav { padding: 1rem; }
+            header { padding: 3rem 1rem; }
+            .gallery img { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav>
+        <div class="logo-text">
+            Vanguardia<br>
+            <span class="logo-subtext">Estratégica</span>
+        </div>
+        <a href="#contacto" class="btn-consultar">Consultar</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <span class="tagline">Retiros de Reseteo Estratégico</span>
+        <h1>Privacidad absoluta para decisiones críticas.</h1>
+        <p class="hero-text">
+            Sabemos lo que has luchado para llegar a donde estás. Ya seas piloto, ingeniera o alta ejecutiva, en roles de alto escrutinio a veces la decisión más inteligente es desaparecer del radar, gestionar tu contingencia en privado y resetear tu enfoque. Sin que nadie cuestione tus movimientos.
+        </p>
+        
+        <div class="gallery">
+            <!-- Usamos las imágenes que solicitaste y un servicio de respaldo por si el archivo local falla -->
+            <img src="atractiva-mujer-piloto-sentada-en-el-helicoptero-ADSF01068.jpg" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=400&h=300'" alt="Mujer Profesional">
+            <img src="download (17).jpg" onerror="this.src='https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?auto=format&fit=crop&q=80&w=400&h=300'" alt="Arquitectura Oaxaca">
+        </div>
+    </header>
+
+    <!-- Servicios -->
+    <section class="services">
+        <div class="services-container">
+            <h2>Nuestros Servicios de Contención</h2>
+            <p>Gestionamos todo tu viaje bajo una capa de anonimato corporativo. Desde tu llegada al aeropuerto hasta tu recuperación total, operamos con total discreción.</p>
+            
+            <ul class="services-list">
+                <li>Asesoría estratégica para tu carrera y manejo de contingencias.</li>
+                <li>Acompañamiento especializado de personal clínico y psicológico.</li>
+                <li>Logística integral: Vuelos desde tu ciudad de origen, transporte privado y hospedaje exclusivo.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <p class="footer-quote">"Privacidad absoluta para decisiones críticas."</p>
+        <p class="footer-legal">Operamos bajo esquemas de consultoría empresarial. Servicios amparados bajo cédulas profesionales en Administración y Psicología.</p>
+    </footer>
+
+</body>
+</html>
